@@ -7,7 +7,7 @@ dotnet lambda deploy-function \
     --profile default \
     --project-location ../../../src/awslambdas3app \
     --configuration Release \
-    --framework net8.0 \
+    --framework net10.0 \
     --function-runtime dotnet8 \
     --function-memory-size 256 \
     --ephemerals-storage-size 512 \

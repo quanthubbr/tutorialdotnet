@@ -17,10 +17,10 @@
   ],
   "Assets": [
     {
-      "Identity": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/bundle/spavueviteapp.styles.css",
+      "Identity": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/bundle/spavueviteapp.styles.css",
       "SourceId": "spavueviteapp",
       "SourceType": "Computed",
-      "ContentRoot": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/bundle/",
+      "ContentRoot": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/bundle/",
       "BasePath": "_content/spavueviteapp",
       "RelativePath": "spavueviteapp.styles.css",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/bundle/spavueviteapp.styles.css"
+      "OriginalItemSpec": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/bundle/spavueviteapp.styles.css"
     },
     {
-      "Identity": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/projectbundle/spavueviteapp.bundle.scp.css",
+      "Identity": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/projectbundle/spavueviteapp.bundle.scp.css",
       "SourceId": "spavueviteapp",
       "SourceType": "Computed",
-      "ContentRoot": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/projectbundle/",
+      "ContentRoot": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/projectbundle/",
       "BasePath": "_content/spavueviteapp",
       "RelativePath": "spavueviteapp.bundle.scp.css",
       "AssetKind": "All",
@@ -52,7 +52,7 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net8.0/scopedcss/projectbundle/spavueviteapp.bundle.scp.css"
+      "OriginalItemSpec": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/obj/Debug/net10.0/scopedcss/projectbundle/spavueviteapp.bundle.scp.css"
     },
     {
       "Identity": "/home/user/projects/tutorialdotnetlocal/10-spavueviteapp/spavueviteapp/wwwroot/favicon.ico",
